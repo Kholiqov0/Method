@@ -1,0 +1,6 @@
+*.exe
+*.o
+build/
+cmake-build-*/
+.idea/
+in.txt
