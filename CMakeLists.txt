@@ -8,6 +8,6 @@ if(NOT CMAKE_BUILD_TYPE)
     set(CMAKE_BUILD_TYPE Release)
 endif()
 
-add_executable(slau slau_mmain.cpp slau.cpp slau.h)
+add_executable(slau slau_mmain.cpp slau.cpp gauss.cpp slau.h)
 
 configure_file(${CMAKE_SOURCE_DIR}/date.txt ${CMAKE_BINARY_DIR}/date.txt COPYONLY)

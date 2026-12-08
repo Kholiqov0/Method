@@ -22,6 +22,11 @@ namespace
     };
 
     const method_info METHODS[] = {
+        {"Gauss (no pivot)",            gauss_no_pivot},
+        {"Gauss (column pivot)",        gauss_column_pivot},
+        {"Gauss (row pivot)",           gauss_row_pivot},
+        {"Gauss (full pivot)",          gauss_full_pivot},
+        {"Gauss (full pivot, indexed)", gauss_full_pivot_indexed},
         {"Householder reflections",     householder},
     };
     const int METHOD_COUNT = sizeof(METHODS) / sizeof(METHODS[0]);
@@ -132,8 +137,7 @@ namespace
 
         const bool cut = size > 0 && size < n - 1;
         const int shown = cut ? size : n;
-        auto print_table = [&](const char *title, 
-            std::vector<double> run_result::*field) {
+        auto print_table = [&](const char *title, std::vector<double> run_result::*field) {
             std::printf("\n%s\n%7s", title, "i");
             for (int m = 0; m < METHOD_COUNT; m++)
                 std::printf(" %17d", m + 1);
