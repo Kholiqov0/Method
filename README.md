@@ -21,8 +21,6 @@ g++ -std=c++17 -O2 -Wall -Wextra -o slau *.cpp
 
 На Windows, если запуск из Git Bash падает с ошибкой DLL, добавьте ключ `-static`.
 
-**CLion / CMake:** открыть папку проекта и нажать Run. `CMakeLists.txt` сам копирует `date.txt` в папку сборки.
-
 ## Структура
 
 | Файл | Содержимое |
