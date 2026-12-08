@@ -40,6 +40,16 @@ double pivot_eps(const double *a, int n);
 
 int back_substitution(const double *a, const double *b, double *x, int n, double eps);
 
+int gauss_no_pivot(double *a, double *b, double *x, int n);
+
+int gauss_column_pivot(double *a, double *b, double *x, int n);
+
+int gauss_row_pivot(double *a, double *b, double *x, int n);
+
+int gauss_full_pivot(double *a, double *b, double *x, int n);
+
+int gauss_full_pivot_indexed(double *a, double *b, double *x, int n);
+
 int householder(double *a, double *b, double *x, int n);
 
 void calc_residual(const double *a, const double *x, const double *b, double *r, int n);
